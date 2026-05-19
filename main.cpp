@@ -58,12 +58,12 @@ void keyboard(unsigned char key, int x, int y)
 
         case 'b':
         case 'B':
-            moverDireitaY -= 0.2f; // desce
+            moverDireitaY -= 0.2f;
             break;
 
         case 'c':
         case 'C':
-            moverDireitaY += 0.2f; // sobe
+            moverDireitaY += 0.2f;
             break;
 
         case 'o':
@@ -87,7 +87,6 @@ void init()
     glMatrixMode(GL_PROJECTION);
     glLoadIdentity();
 
-    // Define o sistema de coordenadas da tela
     gluOrtho2D(-1.0, 1.0, -1.0, 1.0);
 
     glMatrixMode(GL_MODELVIEW);
